@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0a0d14">
+<meta name="description" content="Sagar Hole — Python Full-Stack Developer. Explore Python and Django projects, frontend development, SQL databases and version control.">
+<title>Sagar Hole | Python Full-Stack Developer</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230c1019' rx='13'/%3E%3Cpath d='M40 21H28q-6 0-6 6t6 6h8q6 0 6 6t-6 6H24' fill='none' stroke='%23bcf4df' stroke-width='6' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="nav shell">
+    <a class="brand" href="#home" aria-label="Sagar Hole — home"><span class="brandmark">SH<span>.</span></span><span class="brandname">Sagar Hole<span> / Developer</span></span></a>
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="navlinks"><i></i><i></i></button>
+    <nav id="navlinks" aria-label="Main navigation"><a href="#about">About</a><a href="#work">Work</a><a href="#stack">Stack</a><a href="#journey">Journey</a></nav>
+    <a href="#contact" class="nav-contact">Let's talk <span class="link-dot"></span></a>
+  </div>
+</header>
+<main id="main">
+<section id="home" class="hero">
+  <div class="hero-grid texture"></div>
+  <div class="shell hero-inner">
+    <div class="hero-copy">
+      <div class="eyebrow availability"><span class="status-pulse"></span> PYTHON FULL-STACK DEVELOPER</div>
+      <h1>Hi, I'm<br><span class="hero-name">Sagar Hole<span class="period">.</span></span></h1>
+      <h2>Web applications,<br><span class="gradient-text">from database to browser.</span></h2>
+      <p>I work with Python and Django to build web applications, design responsive interfaces with HTML, CSS and JavaScript, and manage application data with SQL.</p>
+      <div class="hero-actions">
+        <a href="#work" class="button primary">Explore my work <span class="button-indicator"></span></a>
+        <a href="#contact" class="button secondary">Get in touch</a>
+      </div>
+      <div class="hero-social"><a href="https://www.linkedin.com/in/sagar-hole/" target="_blank" rel="noopener noreferrer"><span class="in-icon">in</span> LinkedIn</a><span class="small-separator"></span><a href="mailto:hole1078@gmail.com"><span class="mail-icon"></span> Email me</a></div>
+    </div>
+    <div class="hero-visual" aria-label="Interactive visualization of connected full-stack application layers">
+      <div class="visual-meta"><span><i></i> FULL-STACK DEVELOPMENT</span><span>INTERACTIVE</span></div>
+      <div class="orbit-frame">
+        <canvas id="network" aria-hidden="true"></canvas>
+        <div class="orbit-ring ring-one"></div><div class="orbit-ring ring-two"></div>
+        <div class="crosshair ch-left"></div><div class="crosshair ch-right"></div>
+        <span class="visual-tag vt1"><b></b> PYTHON</span><span class="visual-tag vt2"><b></b> HTML / CSS / JS</span><span class="visual-tag vt3"><b></b> SQL / MYSQL</span><span class="visual-tag vt4"><b></b> DJANGO</span>
+        <div class="orbit-label"><span>FRONTEND</span><span>BACKEND</span><span>DATABASE</span></div>
+      </div>
+      <div class="visual-bottom"><span><i></i> APPLICATION LAYERS</span><button id="motionToggle" class="motion-button" aria-pressed="false" aria-label="Pause network animation"><span class="pause-icon"></span> Pause motion</button></div>
+    </div>
+  </div>
+  <div class="hero-foot shell"><span class="mono">BASED IN INDIA</span><span class="hero-rule"></span><a href="#about" class="scroll-link"><i></i> SCROLL TO EXPLORE</a></div>
+</section>
+<section class="stack-strip" aria-label="Core technologies">
+  <div class="shell strip-inner"><span class="mono strip-label">CORE TOOLKIT</span><div class="strip-tech"><span><b class="tech-letter py">Py</b> Python</span><span><b class="tech-letter dj">dj</b> Django</span><span><b class="tech-letter">H5</b> HTML5</span><span><b class="tech-letter">C3</b> CSS3</span><span><b class="tech-letter">JS</b> JavaScript</span><span><b class="tech-letter sql">▦</b> MySQL</span><span><b class="tech-letter git">◇</b> Git/GitHub</span></div></div>
+</section>
+<section id="about" class="section shell">
+  <div class="section-kicker reveal"><span class="mini-line"></span> ABOUT ME</div>
+  <div class="section-heading reveal"><h2>A bit<br><span class="muted-heading">about me.</span></h2><p>I enjoy working on the backend as much as the frontend, and understanding how the two pieces fit together.</p></div>
+  <div class="about-layout">
+    <article class="about-copy panel reveal">
+      <div class="panel-mark"><span>WHO I AM</span><span class="corner-mark">+</span></div>
+      <h3>I develop full-stack web applications using Python.</h3>
+      <p>My background is in Computer Engineering. I work with Python, Django, HTML, CSS, JavaScript and relational databases to build and improve web applications.</p>
+      <p>I focus on writing readable code, implementing application features, solving bugs and improving my development skills through real projects.</p>
+      <a href="#journey" class="inline-link">My development journey <span class="tiny-dot"></span></a>
+    </article>
+    <div class="code-card reveal">
+      <div class="code-header"><div class="window-dots"><i></i><i></i><i></i></div><span>views.py</span><span>DJANGO</span></div>
+      <div class="code-content" aria-label="Example Django view that lists published stories"><div><em>01</em><span class="code-purple">from</span> django.shortcuts <span class="code-purple">import</span> render</div><div><em>02</em><span class="code-purple">from</span> .models <span class="code-purple">import</span> Story</div><div><em>03</em></div><div><em>04</em><span class="code-purple">def</span> <span class="code-blue">story_list</span>(request):</div><div><em>05</em>    stories = Story.objects.filter(</div><div><em>06</em>        status=<span class="code-mint">"published"</span></div><div><em>07</em>    ).order_by(<span class="code-mint">"-published_at"</span>)</div><div><em>08</em>    <span class="code-purple">return</span> render(</div><div><em>09</em>        request,</div><div><em>10</em>        <span class="code-mint">"stories.html"</span>,</div><div><em>11</em>        {<span class="code-mint">"stories"</span>: stories}</div><div><em>12</em>    )<span class="cursor"></span></div></div>
+      <div class="code-footer"><span><i></i> Example view</span><span>UTF-8 &nbsp; Python</span></div>
+    </div>
+  </div>
+  <div class="principles reveal"><div><span class="principle-icon"><i></i><i></i></span><h3>Clean code</h3><p>Keep code readable and organize it so features are easier to update.</p></div><div><span class="principle-icon shield-icon">◇</span><h3>Reliable backend</h3><p>Work with database models, authentication, validation and CRUD operations.</p></div><div><span class="principle-icon spark-icon">✳</span><h3>Learning by building</h3><p>Improve my skills by developing features, debugging issues and practicing problem solving.</p></div></div>
+</section>
+<section id="work" class="section work-section">
+  <div class="shell">
+    <div class="section-kicker reveal"><span class="mini-line"></span> SELECTED WORK</div>
+    <div class="section-heading reveal"><h2>Selected<br><span class="muted-heading">projects.</span></h2><p>Here are some applications I have worked on, including the features and technologies involved.</p></div>
+    <div class="project-list">
+      <article class="project-card reveal">
+        <div class="project-visual story-visual" aria-label="Illustrative StoryVerse application interface">
+          <div class="browser-preview"><div class="browser-top"><div class="window-dots"><i></i><i></i><i></i></div><span class="browser-url">storyverse / admin</span><span>●</span></div><div class="dash"><div class="dash-sidebar"><div class="dash-logo"><span>✦</span> StoryVerse</div><div class="dash-link active">Overview</div><div class="dash-link">Stories</div><div class="dash-link">Chapters</div><div class="dash-link">Orders</div><div class="dash-link">Reports</div></div><div class="dash-main"><div class="dash-title">Dashboard <span>Overview</span></div><div class="dash-stats"><div>Stories<strong>▤</strong></div><div>Readers<strong>◉</strong></div><div>Orders<strong>▣</strong></div></div><div class="dash-chart"><span>Reading activity</span><div class="chart-bars"><i style="--h:35%"></i><i style="--h:68%"></i><i style="--h:48%"></i><i style="--h:77%"></i><i style="--h:59%"></i><i style="--h:90%"></i><i style="--h:72%"></i><i style="--h:100%"></i></div></div><div class="dash-table"><span>Recent stories</span><div><i></i><b></b><em></em></div><div><i></i><b></b><em></em></div></div></div></div></div>
+          <div class="preview-label">INTERFACE CONCEPT</div>
+        </div>
+        <div class="project-info"><div class="project-meta"><span class="project-type"><i></i> FULL-STACK WEB PLATFORM</span><span class="project-state">In development</span></div><h3>StoryVerse</h3><p>A Django web application where readers can discover, purchase and read stories, while admins manage stories, chapters and orders.</p><div class="project-highlight"><span class="marker">+</span> User accounts, CRUD, role-based access and order management</div><div class="tags"><span>Django</span><span>Python</span><span>PostgreSQL</span><span>Razorpay</span></div><button class="case-button" data-project="story">Explore case study <span class="expand-icon">+</span></button></div>
+      </article>
+      <article class="project-card reveal">
+        <div class="project-visual hostel-visual" aria-label="Illustrative HostelFinder application interface">
+          <div class="browser-preview hostel-browser"><div class="browser-top"><div class="window-dots"><i></i><i></i><i></i></div><span class="browser-url">hostelfinder / explore</span><span>●</span></div><div class="hostel-app"><div class="hostel-nav"><strong>H<span>F</span> HostelFinder</strong><span>Explore &nbsp; &nbsp; Sign in</span></div><div class="hostel-hero"><span>FIND YOUR SPACE</span><b>Find a place<br>to call home.</b><div class="fake-search"><span>Search by location</span><i>Search</i></div></div><div class="hostel-list"><div class="room"><div class="room-art room1"><span></span><i></i></div><b>Explore hostels</b><span class="fake-line"></span></div><div class="room"><div class="room-art room2"><span></span><i></i></div><b>Compare options</b><span class="fake-line"></span></div><div class="room"><div class="room-art room3"><span></span><i></i></div><b>Find your fit</b><span class="fake-line"></span></div></div></div></div>
+          <div class="preview-label">INTERFACE CONCEPT</div>
+        </div>
+        <div class="project-info"><div class="project-meta"><span class="project-type"><i></i> DISCOVERY PLATFORM</span><span class="project-state">Early development</span></div><h3>HostelFinder</h3><p>A web application in development to help students and professionals find hostels and compare accommodation options.</p><div class="project-highlight"><span class="marker">+</span> Planned location search, filters and hostel listings</div><div class="tags"><span>Python</span><span>Django</span><span>SQL</span><span>HTML5</span><span>CSS3</span></div><button class="case-button" data-project="hostel">Explore project <span class="expand-icon">+</span></button></div>
+      </article>
+    </div>
+  </div>
+</section>
+<section id="stack" class="section shell">
+  <div class="section-kicker reveal"><span class="mini-line"></span> TECHNICAL TOOLKIT</div>
+  <div class="section-heading reveal"><h2>My technical<br><span class="muted-heading">skills.</span></h2><p>The languages, frameworks, databases and tools I work with or am developing through my Python full-stack course.</p></div>
+  <div class="toolkit">
+    <article class="skill-card reveal"><div class="skill-icon">&#123; &#125;</div><div><h3>Backend</h3><p>Server-side development</p></div><div class="skill-items"><span>Python</span><span>OOP</span><span>Django</span><span>Django ORM</span><span>CRUD</span><span>Authentication</span><span>REST API fundamentals</span></div></article>
+    <article class="skill-card reveal"><div class="skill-icon">&lt;/&gt;</div><div><h3>Frontend</h3><p>Web interfaces</p></div><div class="skill-items"><span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Responsive Design</span><span>DOM Manipulation</span><span>Django Templates</span></div></article>
+    <article class="skill-card reveal"><div class="skill-icon db-icon"><i></i></div><div><h3>Databases</h3><p>Relational data and queries</p></div><div class="skill-items"><span>SQL</span><span>MySQL</span><span>PostgreSQL</span><span>SQLite</span><span>Joins</span><span>Data Modeling</span></div></article>
+    <article class="skill-card reveal"><div class="skill-icon">⌘</div><div><h3>Developer Tools</h3><p>Version control and fundamentals</p></div><div class="skill-items"><span>Git</span><span>GitHub</span><span>Debugging</span><span>Testing fundamentals</span><span>DSA</span><span>Problem Solving</span></div></article>
+  </div>
+  <div class="workflow-panel reveal">
+    <div class="workflow-art"><div class="workflow-center">&lt;/&gt;</div><i class="workflow-ring r1"></i><i class="workflow-ring r2"></i><i class="workflow-ring r3"></i><span class="workflow-point ap1"></span><span class="workflow-point ap2"></span><span class="workflow-point ap3"></span></div>
+    <div class="workflow-copy"><div class="project-type"><i></i> DEVELOPMENT WORKFLOW</div><h3>How I build a web application.</h3><p>I start by understanding the requirements and planning the database. Then I implement the backend in Django, connect it to the frontend, test the workflows and track changes with Git.</p><div class="tags"><span>Plan</span><span>Develop</span><span>Test</span><span>Version Control</span></div></div>
+  </div>
+</section>
+<section id="journey" class="section journey-section">
+  <div class="shell">
+    <div class="section-kicker reveal"><span class="mini-line"></span> MY JOURNEY</div>
+    <div class="section-heading reveal"><h2>Education &<br><span class="muted-heading">experience.</span></h2><p>My computer engineering background and ongoing development work.</p></div>
+    <div class="timeline">
+      <article class="timeline-item reveal"><div class="timeline-marker"></div><div class="timeline-date current">CURRENT FOCUS</div><div class="timeline-body"><h3>Python Full-Stack Development</h3><p>Building my Python, Django, JavaScript and SQL skills through a full-stack development course, practical projects and coding practice.</p></div></article>
+      <article class="timeline-item reveal"><div class="timeline-marker"></div><div class="timeline-date">PROFESSIONAL EXPERIENCE</div><div class="timeline-body"><h3>Python Developer</h3><p>Developing web applications with Python and Django, working on database models, CRUD features, authentication and frontend pages.</p></div></article>
+      <article class="timeline-item reveal"><div class="timeline-marker"></div><div class="timeline-date">FOUNDATION</div><div class="timeline-body"><h3>Computer Engineering</h3><p>Studied computer engineering, with a foundation in programming, databases and problem solving.</p></div></article>
+    </div>
+  </div>
+</section>
+<section id="contact" class="contact-section">
+  <div class="shell contact-inner reveal">
+    <div class="contact-copy"><div class="section-kicker"><span class="mini-line"></span> GET IN TOUCH</div><h2>Let's<br><span class="gradient-text">connect.</span></h2><p>I'm interested in Python full-stack development opportunities. If you'd like to discuss a role or a project, feel free to get in touch.</p><div class="contact-actions"><a class="button primary" href="mailto:hole1078@gmail.com">Send me an email <span class="button-indicator"></span></a><a class="button secondary" href="https://www.linkedin.com/in/sagar-hole/" target="_blank" rel="noopener noreferrer">Connect on LinkedIn</a></div></div>
+    <div class="contact-panel"><span class="mono">DIRECT CONTACT</span><a href="mailto:hole1078@gmail.com" class="email-text">hole1078@gmail.com</a><button class="copy-button" id="copyEmail"><span class="copy-icon"></span><span>Copy email address</span></button><span class="contact-location"><i></i> India</span><p role="status" id="copyStatus" class="copy-status"></p></div>
+  </div>
+</section>
+</main>
+<footer><div class="shell footer-inner"><a class="brand" href="#home"><span class="brandmark">SH<span>.</span></span><span>Sagar Hole</span></a><span>© <span id="year">2026</span> Sagar Hole. All rights reserved.</span><a class="back-top" href="#home">Back to top <i></i></a></div></footer>
+<dialog id="caseDialog" aria-labelledby="dialogTitle"><div class="dialog-inner"><button class="dialog-close" aria-label="Close project detail">×</button><p class="project-type" id="dialogType"></p><h2 id="dialogTitle"></h2><p id="dialogSummary"></p><div id="dialogContent"></div><button class="button secondary dialog-done">Close case study</button></div></dialog>
+</body>
+</html>
